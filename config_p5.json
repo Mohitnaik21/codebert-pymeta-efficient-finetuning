@@ -1,0 +1,19 @@
+{
+  "source_config": "config_p2.json",
+  "modes": ["full", "last4", "last2"],
+  "learning_rates": ["1e-5", "2e-5", "5e-5", "1e-4", "2e-4", "4e-4"],
+  "tuning_seed": 20261123,
+  "confirmation_seeds": [20261124, 20261125, 20261126],
+  "planned_epochs": 5,
+  "exact_update_cap": 6050,
+  "scheduler_total_steps": 6050,
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 4,
+  "evaluation_interval_steps": 100,
+  "weight_decay": 0.01,
+  "schedule": "linear",
+  "warmup_steps": 0,
+  "validation_targets": [0.20, 0.30, 0.40, 0.50],
+  "precision": "float32",
+  "tf32": false
+}

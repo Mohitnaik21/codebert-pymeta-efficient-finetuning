@@ -1,0 +1,197 @@
+{
+  "config_sha256": "75a8528a0dcf808ac51b63d9383d23ca4bfc9e4cab1d9ce798f9db2e396eb9ca",
+  "confirmation": [
+    {
+      "learning_rate": null,
+      "mode": "full",
+      "run_id": "confirm_full_s20261124",
+      "seed": 20261124,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "full",
+      "run_id": "confirm_full_s20261125",
+      "seed": 20261125,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "full",
+      "run_id": "confirm_full_s20261126",
+      "seed": 20261126,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "last4",
+      "run_id": "confirm_last4_s20261124",
+      "seed": 20261124,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "last4",
+      "run_id": "confirm_last4_s20261125",
+      "seed": 20261125,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "last4",
+      "run_id": "confirm_last4_s20261126",
+      "seed": 20261126,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "last2",
+      "run_id": "confirm_last2_s20261124",
+      "seed": 20261124,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "last2",
+      "run_id": "confirm_last2_s20261125",
+      "seed": 20261125,
+      "stage": "confirmation"
+    },
+    {
+      "learning_rate": null,
+      "mode": "last2",
+      "run_id": "confirm_last2_s20261126",
+      "seed": 20261126,
+      "stage": "confirmation"
+    }
+  ],
+  "protocol": "P5-B Option B",
+  "tuning": [
+    {
+      "learning_rate": "1e-5",
+      "mode": "full",
+      "run_id": "tune_full_lr1e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "2e-5",
+      "mode": "full",
+      "run_id": "tune_full_lr2e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "5e-5",
+      "mode": "full",
+      "run_id": "tune_full_lr5e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "1e-4",
+      "mode": "full",
+      "run_id": "tune_full_lr1e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "2e-4",
+      "mode": "full",
+      "run_id": "tune_full_lr2e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "4e-4",
+      "mode": "full",
+      "run_id": "tune_full_lr4e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "1e-5",
+      "mode": "last4",
+      "run_id": "tune_last4_lr1e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "2e-5",
+      "mode": "last4",
+      "run_id": "tune_last4_lr2e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "5e-5",
+      "mode": "last4",
+      "run_id": "tune_last4_lr5e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "1e-4",
+      "mode": "last4",
+      "run_id": "tune_last4_lr1e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "2e-4",
+      "mode": "last4",
+      "run_id": "tune_last4_lr2e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "4e-4",
+      "mode": "last4",
+      "run_id": "tune_last4_lr4e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "1e-5",
+      "mode": "last2",
+      "run_id": "tune_last2_lr1e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "2e-5",
+      "mode": "last2",
+      "run_id": "tune_last2_lr2e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "5e-5",
+      "mode": "last2",
+      "run_id": "tune_last2_lr5e-5_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "1e-4",
+      "mode": "last2",
+      "run_id": "tune_last2_lr1e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "2e-4",
+      "mode": "last2",
+      "run_id": "tune_last2_lr2e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    },
+    {
+      "learning_rate": "4e-4",
+      "mode": "last2",
+      "run_id": "tune_last2_lr4e-4_s20261123",
+      "seed": 20261123,
+      "stage": "tuning"
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "confirmation_only": {
+    "full": {
+      "committed_history_minutes": {
+        "mean": 94.51837978132178,
+        "sample_sd": 1.9084638907649085,
+        "values": [
+          94.20840309623163,
+          92.78387870516696,
+          96.56285754256677
+        ]
+      },
+      "compute_seconds_per_update": {
+        "mean": 0.6478375376188248,
+        "sample_sd": 0.011910064241022002,
+        "values": [
+          0.6512963975682347,
+          0.6345808856842091,
+          0.6576353296040305
+        ]
+      },
+      "test_accuracy": {
+        "mean": 0.5881585273713854,
+        "sample_sd": 0.0113805528254043,
+        "values": [
+          0.6004533278384504,
+          0.5860292602513909,
+          0.5779929940243148
+        ]
+      },
+      "test_macro_f1": {
+        "mean": 0.3229033974258877,
+        "sample_sd": 0.012803829653279903,
+        "values": [
+          0.3365921674750503,
+          0.31122153013301107,
+          0.3208964946696017
+        ]
+      },
+      "train_peak_allocated_gib": {
+        "mean": 4.434634367624919,
+        "sample_sd": 0.0361078491302416,
+        "values": [
+          4.404350757598877,
+          4.424957752227783,
+          4.474594593048096
+        ]
+      },
+      "trainable_parameters": 124656398
+    },
+    "last2": {
+      "committed_history_minutes": {
+        "mean": 56.947157313189464,
+        "sample_sd": 1.2135589623428968,
+        "values": [
+          56.296004877635276,
+          56.19815187546677,
+          58.34731518646634
+        ]
+      },
+      "compute_seconds_per_update": {
+        "mean": 0.2815635150324004,
+        "sample_sd": 0.004255073439528611,
+        "values": [
+          0.28185940081457617,
+          0.27716822135774033,
+          0.28566292292488477
+        ]
+      },
+      "test_accuracy": {
+        "mean": 0.46644687135105434,
+        "sample_sd": 0.010759180300817454,
+        "values": [
+          0.47413970739748607,
+          0.4710488357716876,
+          0.4541520708839893
+        ]
+      },
+      "test_macro_f1": {
+        "mean": 0.24875937265145676,
+        "sample_sd": 0.023174337374897967,
+        "values": [
+          0.2670596564865137,
+          0.22270140351004,
+          0.2565170579578166
+        ]
+      },
+      "train_peak_allocated_gib": {
+        "mean": 1.1304949124654133,
+        "sample_sd": 0.004108893710351766,
+        "values": [
+          1.126969337463379,
+          1.1295080184936523,
+          1.135007381439209
+        ]
+      },
+      "trainable_parameters": 14777102
+    },
+    "last4": {
+      "committed_history_minutes": {
+        "mean": 64.41266240392756,
+        "sample_sd": 1.035496152828246,
+        "values": [
+          63.88708460401588,
+          63.74535546758367,
+          65.60554714018313
+        ]
+      },
+      "compute_seconds_per_update": {
+        "mean": 0.35344210590559,
+        "sample_sd": 0.005038249601397264,
+        "values": [
+          0.35512096276595295,
+          0.3477787746179922,
+          0.35742658033282476
+        ]
+      },
+      "test_accuracy": {
+        "mean": 0.4883577168761591,
+        "sample_sd": 0.011331322550890179,
+        "values": [
+          0.4759942303729652,
+          0.4982485060787142,
+          0.49083041417679785
+        ]
+      },
+      "test_macro_f1": {
+        "mean": 0.2931871866754058,
+        "sample_sd": 0.012188803105623926,
+        "values": [
+          0.287185837498365,
+          0.30721304957021334,
+          0.285162672957639
+        ]
+      },
+      "train_peak_allocated_gib": {
+        "mean": 1.7011086146036785,
+        "sample_sd": 0.012834579069889567,
+        "values": [
+          1.690622329711914,
+          1.697282314300537,
+          1.715421199798584
+        ]
+      },
+      "trainable_parameters": 28952846
+    }
+  },
+  "paired_test_macro_f1": {
+    "full_minus_last2": {
+      "mean": 0.07414402477443091,
+      "sample_sd": 0.012713881071298774,
+      "values": [
+        0.06953251098853658,
+        0.08852012662297107,
+        0.06437943671178509
+      ]
+    },
+    "full_minus_last4": {
+      "mean": 0.029716210750481902,
+      "sample_sd": 0.02328948076094232,
+      "values": [
+        0.04940632997668526,
+        0.004008480562797734,
+        0.03573382171196271
+      ]
+    },
+    "last4_minus_last2": {
+      "mean": 0.04442781402394901,
+      "sample_sd": 0.03497399579544825,
+      "values": [
+        0.02012618101185132,
+        0.08451164606017333,
+        0.028645614999822377
+      ]
+    }
+  },
+  "time_to_target": {
+    "0.2": {
+      "full": {
+        "median_minutes_among_reached_if_at_least_two": 30.6564613,
+        "reached_seeds": 3,
+        "seed_outcomes": [
+          {
+            "minutes": 31.060668449999998,
+            "seed": 20261124,
+            "status": "reached"
+          },
+          {
+            "minutes": 30.6564613,
+            "seed": 20261125,
+            "status": "reached"
+          },
+          {
+            "minutes": 30.332043533333334,
+            "seed": 20261126,
+            "status": "reached"
+          }
+        ]
+      },
+      "last2": {
+        "median_minutes_among_reached_if_at_least_two": 46.48327631666666,
+        "reached_seeds": 2,
+        "seed_outcomes": [
+          {
+            "minutes": 44.543546533333334,
+            "seed": 20261124,
+            "status": "reached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": 48.423006099999995,
+            "seed": 20261126,
+            "status": "reached"
+          }
+        ]
+      },
+      "last4": {
+        "median_minutes_among_reached_if_at_least_two": 29.735545433333336,
+        "reached_seeds": 3,
+        "seed_outcomes": [
+          {
+            "minutes": 38.519120199999996,
+            "seed": 20261124,
+            "status": "reached"
+          },
+          {
+            "minutes": 29.735545433333336,
+            "seed": 20261125,
+            "status": "reached"
+          },
+          {
+            "minutes": 25.823903733333335,
+            "seed": 20261126,
+            "status": "reached"
+          }
+        ]
+      }
+    },
+    "0.3": {
+      "full": {
+        "median_minutes_among_reached_if_at_least_two": 64.09751706666667,
+        "reached_seeds": 3,
+        "seed_outcomes": [
+          {
+            "minutes": 67.06461066666667,
+            "seed": 20261124,
+            "status": "reached"
+          },
+          {
+            "minutes": 57.06174611666667,
+            "seed": 20261125,
+            "status": "reached"
+          },
+          {
+            "minutes": 64.09751706666667,
+            "seed": 20261126,
+            "status": "reached"
+          }
+        ]
+      },
+      "last2": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      },
+      "last4": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      }
+    },
+    "0.4": {
+      "full": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      },
+      "last2": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      },
+      "last4": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      }
+    },
+    "0.5": {
+      "full": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      },
+      "last2": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      },
+      "last4": {
+        "median_minutes_among_reached_if_at_least_two": null,
+        "reached_seeds": 0,
+        "seed_outcomes": [
+          {
+            "minutes": null,
+            "seed": 20261124,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261125,
+            "status": "unreached"
+          },
+          {
+            "minutes": null,
+            "seed": 20261126,
+            "status": "unreached"
+          }
+        ]
+      }
+    }
+  },
+  "train_majority_baseline": {
+    "accuracy": 0.3917164640428601,
+    "class_id": 0,
+    "class_name": "No Error",
+    "eligible_test_rows": 4853,
+    "fixed_class_count": 14,
+    "macro_f1": 0.04020897669106138,
+    "source": "retained protected-test aggregate metrics"
+  }
+}

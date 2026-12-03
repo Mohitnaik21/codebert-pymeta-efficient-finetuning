@@ -1,0 +1,22 @@
+{
+  "dataset_repo": "CircleCat/pymeta",
+  "dataset_revision": "db66bd04916cdbefee9ad66774b4598e5f2a3ba0",
+  "documentation_repo": "Circle-Cat/pymeta",
+  "documentation_revision": "5e915fcc3ff0b01526086fe0b343540434273532",
+  "grouping_file": "metadata/question_groups.csv",
+  "raw_sha256": {
+    "train.csv": "66b217b6a6920decc91cdf7633945fdabf59e669cec3a35be45730fa8351c22d",
+    "dev.csv": "767541f2f630b9f42bef9fd45934adf674fe6f4acee4c7b6fa21cc2a5018727e",
+    "test.csv": "314fd14743cde7fbb029fa9585cce3da859e3d5da14963d7cfe985a543af5832",
+    "question_groups.csv": "24c1e36cd7052fe478726647b8d54d96a4d4bdfa4bd68026e07e4f03715d152e"
+  },
+  "seed": 20261123,
+  "split_algorithm": "seeded-group-shuffle-largest-row-deficit-v1",
+  "target_fractions": {"train": 0.8, "validation": 0.1, "test": 0.1},
+  "correction_1": {
+    "algorithm": "seed-plus-trial-group-shuffle-coverage-then-row-deviation-v1",
+    "trials": 20000,
+    "minimum_class_counts": {"train": 1, "validation": 5, "test": 10},
+    "proposed_primary_exclusions": ["invalid_judge_outcome", "placeholder_reference"]
+  }
+}

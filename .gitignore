@@ -1,0 +1,34 @@
+# Private educational records, manifests, predictions, checkpoints, and run outputs
+data/
+runs/
+audit/candidate_manifest*.jsonl
+audit/candidate_groups.json
+audit/dataset_audit.json
+audit/correction1_audit.json
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.zip
+*.tar.gz
+*.log
+
+# Local environments, caches, secrets, and editor files
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.DS_Store
+.vscode/
+.idea/
+
+
+# Retained locally pending third-party redistribution review
+configs/approved_group_assignment.json

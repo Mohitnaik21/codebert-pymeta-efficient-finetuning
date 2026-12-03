@@ -1,0 +1,21 @@
+{
+  "model_id": "microsoft/codebert-base",
+  "model_revision": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+  "tokenizer_revision": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+  "dataset_revision": "db66bd04916cdbefee9ad66774b4598e5f2a3ba0",
+  "approved_manifest": "audit/candidate_manifest_correction1.jsonl",
+  "approved_manifest_sha256": "91815252d97463050c6cf7e08f4ba91a9bb22527a7189100747f077addeea6bc",
+  "eligible_counts": {"train": 38877, "validation": 4909, "test": 4853},
+  "num_labels": 14,
+  "max_length": 512,
+  "truncation": "longest_first",
+  "seed": 20261123,
+  "epochs": 3,
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 4,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "schedule": "linear",
+  "warmup_steps": 0,
+  "evaluation_interval_steps": 100
+}

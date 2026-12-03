@@ -1,0 +1,24 @@
+{
+  "matrix_sha256": "050237170bead051bdde9b1f4bc88a01ccccff21384dc588669fb6d25090c6dc",
+  "protocol": "P5-B Option B",
+  "selected": {
+    "full": {
+      "diverged_runs": [],
+      "learning_rate": "2e-5",
+      "rounded_macro_f1": 0.268445,
+      "tuning_run_id": "tune_full_lr2e-5_s20261123"
+    },
+    "last2": {
+      "diverged_runs": [],
+      "learning_rate": "2e-4",
+      "rounded_macro_f1": 0.222774,
+      "tuning_run_id": "tune_last2_lr2e-4_s20261123"
+    },
+    "last4": {
+      "diverged_runs": [],
+      "learning_rate": "5e-5",
+      "rounded_macro_f1": 0.240343,
+      "tuning_run_id": "tune_last4_lr5e-5_s20261123"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+* text=auto eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+LICENSE text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.png binary
+* whitespace=-blank-at-eof
+*.svg whitespace=-trailing-space,-blank-at-eof
+
+# Preserve exact bytes of hash-pinned research configurations.
+config.json -text whitespace=cr-at-eol,-blank-at-eof
+config_p2.json -text whitespace=cr-at-eol,-blank-at-eof
+config_p3_pilot.json -text whitespace=cr-at-eol,-blank-at-eof
+config_p5.json -text whitespace=cr-at-eol,-blank-at-eof
+audit/p5_matrix.json -text whitespace=cr-at-eol,-blank-at-eof
+audit/p5_tuning_selection.json -text whitespace=cr-at-eol,-blank-at-eof
+audit/p4_parameter_inventory.json -text whitespace=cr-at-eol,-blank-at-eof

@@ -1,0 +1,21 @@
+{
+  "source_revision": "bcacbff028c21f32f6ccf6397f36bf1799b56356",
+  "approved_data_manifest_sha256": "91815252d97463050c6cf7e08f4ba91a9bb22527a7189100747f077addeea6bc",
+  "frozen_registry_sha256": "ff210aad4ebc97bbb5231822735abbc0a2784f645f4b30e1fd4645b4b375fbcf",
+  "approved_test_selection_sha256": "5688264fef7c7e39eeadfaad0bb8b0b9bf6c69b1790022ad1bd2497ee60f088e",
+  "final_analysis_sha256": "dfdbe0f33beffdeb15600796b8f2a5ad6bb6e3855a1277321af431360d2e7514",
+  "tuning_status_corrections": [
+    "tune_full_lr2e-5_s20261123",
+    "tune_last2_lr2e-5_s20261123",
+    "tune_last4_lr2e-5_s20261123"
+  ],
+  "tuning_runs": 18,
+  "confirmation_runs": 9,
+  "validation_points_per_run": 65,
+  "protected_test_runs": 9,
+  "eligible_rows": {
+    "train": 38877,
+    "validation": 4909,
+    "test": 4853
+  }
+}

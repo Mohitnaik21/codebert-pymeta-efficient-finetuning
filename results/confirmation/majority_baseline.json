@@ -1,0 +1,9 @@
+{
+  "class_id": 0,
+  "class_name": "No Error",
+  "accuracy": 0.3917164640428601,
+  "macro_f1": 0.04020897669106138,
+  "eligible_test_rows": 4853,
+  "fixed_class_count": 14,
+  "source": "retained protected-test aggregate metrics"
+}

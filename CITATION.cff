@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this repository and the upstream PyMETA and CodeBERT sources."
+title: "Efficient CodeBERT fine-tuning for programming error classification"
+type: software
+authors:
+  - name: "Mohit Naik"
+version: 0.1.0
+
